@@ -1,0 +1,20 @@
+# Local data downloads and full-run outputs.
+data/
+outputs/*
+
+# Keep the output directory and the small documented example artifacts.
+!outputs/.gitkeep
+!outputs/looe_key_sst_1985.csv
+!outputs/looe_key_sst_1985_cells.csv
+!outputs/looe_key_sst_1985_report.md
+!outputs/looe_key_sst_map.html
+
+# Runtime logs and R session files.
+*.log
+.Rhistory
+.RData
+.Ruserdata
+
+# OS/editor noise.
+.DS_Store
+.vscode/
